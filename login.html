@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | Time Zone Converter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="auth-bg">
+    <div class="auth-center-wrapper">
+        <div class="auth-card card shadow-custom fade-in">
+            <div class="card-header text-center bg-transparent border-0">
+                <div class="auth-logo mb-2">
+                    <i class="fas fa-globe-americas fa-3x text-gradient"></i>
+                </div>
+                <h2 id="form-title" class="mb-0">Login</h2>
+                <p class="auth-subtitle">Access your Time Zone Converter account</p>
+            </div>
+            <div class="card-body">
+                <form id="login-form">
+                    <div class="mb-3">
+                        <label for="login-gmail" class="form-label">Gmail</label>
+                        <input type="email" class="form-control auth-input" id="login-gmail" required placeholder="your@email.com">
+                    </div>
+                    <div class="mb-3">
+                        <label for="login-password" class="form-label">Password</label>
+                        <input type="password" class="form-control auth-input" id="login-password" required placeholder="Password">
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 auth-btn">Login</button>
+                </form>
+                <form id="register-form" style="display:none;">
+                    <div class="mb-3">
+                        <label for="register-name" class="form-label">Name</label>
+                        <input type="text" class="form-control auth-input" id="register-name" required placeholder="Your Name">
+                    </div>
+                    <div class="mb-3">
+                        <label for="register-gmail" class="form-label">Gmail</label>
+                        <input type="email" class="form-control auth-input" id="register-gmail" required placeholder="your@email.com">
+                    </div>
+                    <div class="mb-3">
+                        <label for="register-password" class="form-label">Password</label>
+                        <input type="password" class="form-control auth-input" id="register-password" required placeholder="Password">
+                    </div>
+                    <button type="submit" class="btn btn-success w-100 auth-btn">Register</button>
+                </form>
+                <div class="mt-3 text-center">
+                    <span id="toggle-link" class="auth-toggle">Don't have an account? <a href="#" id="show-register">Register</a></span>
+                </div>
+                <div id="auth-message" class="mt-2 text-danger text-center" style="min-height:1.5em;"></div>
+            </div>
+        </div>
+    </div>
+    <script src="auth.js"></script>
+</body>
+</html> 
